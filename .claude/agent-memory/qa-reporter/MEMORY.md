@@ -1,0 +1,2 @@
+- [Figma MCP availability](figma-mcp-availability.md) — Figma 비교 단계는 mcp**figma**\* 도구가 세션에 노출돼 있어야 가능. 없으면 Figma 비교 불가, 코드 검사만 수행.
+- [Component candidates for cards](card-component-map.md) — node 6-1270은 GameCard로 추정. GameCard story가 가리키는 figma node는 9-580 (불일치 가능).

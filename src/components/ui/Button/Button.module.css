@@ -1,0 +1,128 @@
+/* ============================================ */
+/* Button — base                                  */
+/* ============================================ */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-font-family);
+  text-align: center;
+  transition: background-color 120ms ease, color 120ms ease,
+    border-color 120ms ease;
+}
+
+.button:focus-visible {
+  outline: var(--spacing-spacing-3xs) solid var(--border-focus);
+  outline-offset: var(--spacing-spacing-3xs);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+/* ============================================ */
+/* Size — lg                                      */
+/* ============================================ */
+.sizeLg {
+  padding: var(--spacing-spacing-lg) var(--spacing-spacing-2xl);
+  font-family: var(--type-s2subtitle-font-family);
+  font-size: var(--type-s2subtitle-font-size);
+  font-weight: var(--type-s2subtitle-font-weight);
+  line-height: var(--type-s2subtitle-line-height);
+  letter-spacing: var(--type-s2subtitle-letter-spacing);
+}
+
+/* ============================================ */
+/* Size — md                                      */
+/* ============================================ */
+.sizeMd {
+  padding: var(--spacing-spacing-md) var(--spacing-spacing-xl);
+  font-family: var(--type-b1body-font-family);
+  font-size: var(--type-b1body-font-size);
+  font-weight: var(--type-b1body-font-weight);
+  line-height: var(--type-b1body-line-height);
+  letter-spacing: var(--type-b1body-letter-spacing);
+}
+
+/* ============================================ */
+/* Size — sm                                      */
+/* ============================================ */
+.sizeSm {
+  padding: var(--spacing-spacing-sm) var(--spacing-spacing-lg);
+  font-family: var(--type-b3body-font-family);
+  font-size: var(--type-b3body-font-size);
+  font-weight: var(--type-b3body-font-weight);
+  line-height: var(--type-b3body-line-height);
+  letter-spacing: var(--type-b3body-letter-spacing);
+}
+
+/* ============================================ */
+/* Style — primary                                */
+/* ============================================ */
+.primary {
+  background-color: var(--background-primary-btn);
+  color: var(--text-inverse);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--background-active);
+}
+
+.primary:active:not(:disabled) {
+  background-color: var(--background-pressed);
+}
+
+/* ============================================ */
+/* Style — secondary                              */
+/* ============================================ */
+.secondary {
+  background-color: var(--background-secondary-btn);
+  color: var(--text-inverse);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--background-active);
+}
+
+.secondary:active:not(:disabled) {
+  background-color: var(--background-pressed);
+}
+
+/* ============================================ */
+/* Style — outline                                */
+/* ============================================ */
+.outline {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: var(--spacing-spacing-3xs) solid var(--border-primary);
+  border-radius: var(--spacing-spacing-xl);
+}
+
+.outline:hover:not(:disabled) {
+  background-color: var(--background-active);
+  border-color: var(--background-active);
+  color: var(--text-inverse);
+}
+
+.outline:active:not(:disabled) {
+  background-color: var(--background-pressed);
+  border-color: var(--background-pressed);
+  color: var(--text-inverse);
+}
+
+/* outline size overrides — Figma uses tighter padding for outline */
+.outline.sizeLg {
+  padding: var(--spacing-spacing-sm) var(--spacing-spacing-xl);
+}
+
+.outline.sizeMd {
+  padding: var(--spacing-spacing-xs) var(--spacing-spacing-lg);
+}
+
+.outline.sizeSm {
+  padding: var(--spacing-spacing-xxs) var(--spacing-spacing-sm);
+}

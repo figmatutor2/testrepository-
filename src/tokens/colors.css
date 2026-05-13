@@ -1,0 +1,139 @@
+:root {
+  /* ============================================ */
+  /* Primitive — Primary                          */
+  /* ============================================ */
+  --primary-50: #e6f1ff;
+  --primary-100: #b1d5ff;
+  --primary-200: #8bc0ff;
+  --primary-300: #55a4ff;
+  --primary-400: #3592ff;
+  --primary-500: #0277ff;
+  --primary-600: #026ce8;
+  --primary-700: #0154b5;
+  --primary-800: #01418c;
+  --primary-900: #01326b;
+
+  /* ============================================ */
+  /* Primitive — Yellow                           */
+  /* ============================================ */
+  --yellow-50: #fdf2e9;
+  --yellow-100: #f9d6bc;
+  --yellow-200: #f7c29c;
+  --yellow-300: #f3a66e;
+  --yellow-400: #f19552;
+  --yellow-500: #ed7a27;
+  --yellow-600: #d86f23;
+  --yellow-700: #a8571c;
+  --yellow-800: #824315;
+  --yellow-900: #643310;
+
+  /* ============================================ */
+  /* Primitive — Blue                             */
+  /* ============================================ */
+  --blue-50: #e6fbfb;
+  --blue-100: #b0f4f1;
+  --blue-200: #8aeeeb;
+  --blue-300: #54e7e2;
+  --blue-400: #33e2dc;
+  --blue-500: #00dbd3;
+  --blue-600: #00c7c0;
+  --blue-700: #009b96;
+  --blue-800: #007874;
+  --blue-900: #005c59;
+
+  /* ============================================ */
+  /* Primitive — Green                            */
+  /* ============================================ */
+  --green-50: #eafbf2;
+  --green-100: #bef3d6;
+  --green-200: #9eedc3;
+  --green-300: #72e4a7;
+  --green-400: #56df96;
+  --green-500: #2cd77c;
+  --green-600: #28c471;
+  --green-700: #1f9958;
+  --green-800: #187644;
+  --green-900: #125a34;
+
+  /* ============================================ */
+  /* Primitive — Grey                             */
+  /* ============================================ */
+  --grey-50: #f9f9f9;
+  --grey-100: #f2f2f2;
+  --grey-200: #dddddd;
+  --grey-300: #bbbbbb;
+  --grey-400: #999999;
+  --grey-500: #888888;
+  --grey-600: #666666;
+  --grey-700: #505050;
+  --grey-800: #333333;
+  --grey-900: #1a1a1a;
+
+  /* ============================================ */
+  /* Primitive — White (alpha)                    */
+  /* ============================================ */
+  --white-white-100: #ffffff;
+  --white-white-90: #ffffffe5;
+  --white-white-80: #ffffffcc;
+  --white-white-70: #ffffffb2;
+  --white-white-60: #ffffff99;
+  --white-white-50: #ffffff80;
+  --white-white-40: #ffffff66;
+  --white-white-30: #ffffff4d;
+  --white-white-20: #ffffff33;
+  --white-white-10: #ffffff1a;
+
+  /* ============================================ */
+  /* Primitive — Black (alpha)                    */
+  /* ============================================ */
+  --black-black-100: #000000;
+  --black-black-90: #000000e5;
+  --black-black-80: #000000cc;
+  --black-black-70: #000000b2;
+  --black-black-60: #00000099;
+  --black-black-50: #00000080;
+  --black-black-40: #00000066;
+  --black-black-30: #0000004d;
+  --black-black-20: #00000033;
+  --black-black-10: #0000001a;
+
+  /* ============================================ */
+  /* Semantic — Text                              */
+  /* ============================================ */
+  --text-primary: var(--grey-900);
+  --text-secondary: var(--grey-600);
+  --text-grey: var(--grey-400);
+  --text-inverse: var(--white-white-100);
+  --text-recommend: var(--blue-500);
+  --text-footer-link: var(--white-white-60);
+  --text-footer-caption: var(--white-white-50);
+
+  /* ============================================ */
+  /* Semantic — Background                        */
+  /* ============================================ */
+  --background-white: var(--white-white-100);
+  --background-grey: var(--grey-50);
+  --background-active: var(--primary-500);
+  --background-pressed: var(--primary-700);
+  --background-recommend: var(--blue-500);
+  --background-pick: var(--yellow-500);
+  --background-update: var(--green-500);
+  --background-primary-btn: var(--grey-900);
+  --background-secondary-btn: var(--grey-700);
+  --background-footer: var(--grey-800);
+  --background-divider: var(--white-white-20);
+  --background-pagenation: var(--white-white-10);
+
+  /* ============================================ */
+  /* Semantic — Border                            */
+  /* ============================================ */
+  --border-primary: var(--grey-900);
+  --border-secondary: var(--grey-300);
+  --border-focus: var(--primary-600);
+
+  /* ============================================ */
+  /* Semantic — Icon                              */
+  /* ============================================ */
+  --icon-grey: var(--grey-800);
+  --icon-light-grey: var(--grey-300);
+}

@@ -1,0 +1,89 @@
+/* ============================================ */
+/* SearchBar — outer container                    */
+/* ============================================ */
+.root {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding-left: var(--spacing-spacing-xxs);
+  padding-right: var(--spacing-spacing-xxs);
+  border-radius: var(--radius-radius-xxs);
+  background-color: transparent;
+  /* Default state: bottom border only */
+  border-top: 1px solid transparent;
+  border-right: 1px solid transparent;
+  border-left: 1px solid transparent;
+  border-bottom: 1px solid var(--border-secondary);
+  transition: border-color 120ms ease;
+  font-family: var(--font-family-font-family);
+}
+
+/* Focus state: full border in --border-focus */
+.root:focus-within {
+  border-top-color: var(--border-focus);
+  border-right-color: var(--border-focus);
+  border-left-color: var(--border-focus);
+  border-bottom-color: var(--border-focus);
+}
+
+/* Disabled state */
+.rootDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ============================================ */
+/* Input (B5Body typography)                      */
+/* ============================================ */
+.input {
+  flex: 1 0 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  text-transform: uppercase;
+  font-family: var(--type-b5body-font-family);
+  font-size: var(--type-b5body-font-size);
+  font-weight: var(--type-b5body-font-weight);
+  line-height: var(--type-b5body-line-height);
+  letter-spacing: var(--type-b5body-letter-spacing);
+  color: var(--text-primary);
+}
+
+.input::placeholder {
+  color: var(--text-grey);
+  text-transform: uppercase;
+}
+
+.input:disabled {
+  cursor: not-allowed;
+  color: var(--text-grey);
+}
+
+/* ============================================ */
+/* Search button                                  */
+/* ============================================ */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: var(--spacing-spacing-sm);
+  margin: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--icon-grey);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.button:focus-visible {
+  outline: var(--spacing-spacing-3xs) solid var(--border-focus);
+  outline-offset: var(--spacing-spacing-3xs);
+  border-radius: var(--radius-radius-xxs);
+}

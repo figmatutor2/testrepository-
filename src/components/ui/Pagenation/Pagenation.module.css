@@ -1,0 +1,74 @@
+/* ============================================ */
+/* Pagenation — base                              */
+/* ============================================ */
+.pagenation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--spacing-spacing-sm);
+  width: 255px;
+  padding: var(--spacing-spacing-md);
+  border: none;
+  border-radius: var(--radius-radius-none);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-family-font-family);
+  color: var(--text-inverse);
+  transition: background-color 120ms ease;
+}
+
+.pagenation:focus-visible {
+  outline: var(--spacing-spacing-3xs) solid var(--border-focus);
+  outline-offset: var(--spacing-spacing-3xs);
+}
+
+.pagenation:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+/* ============================================ */
+/* State — default                                */
+/* ============================================ */
+.stateDefault {
+  background-color: var(--background-pagenation);
+}
+
+/* ============================================ */
+/* State — active                                 */
+/* ============================================ */
+.stateActive {
+  background-color: var(--background-active);
+}
+
+/* ============================================ */
+/* Slot — gameName (B4Body)                       */
+/* ============================================ */
+.gameName {
+  display: block;
+  width: 100%;
+  font-family: var(--type-b4body-font-family);
+  font-size: var(--type-b4body-font-size);
+  font-weight: var(--type-b4body-font-weight);
+  line-height: var(--type-b4body-line-height);
+  letter-spacing: var(--type-b4body-letter-spacing);
+  color: var(--text-inverse);
+}
+
+/* ============================================ */
+/* Slot — eventName (S1Subtitle, 1-line ellipsis) */
+/* ============================================ */
+.eventName {
+  display: block;
+  width: 100%;
+  font-family: var(--type-s1subtitle-font-family);
+  font-size: var(--type-s1subtitle-font-size);
+  font-weight: var(--type-s1subtitle-font-weight);
+  line-height: var(--type-s1subtitle-line-height);
+  letter-spacing: var(--type-s1subtitle-letter-spacing);
+  color: var(--text-inverse);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

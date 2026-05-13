@@ -1,0 +1,98 @@
+/* ============================================ */
+/* Footer — outer container                       */
+/* ============================================ */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-spacing-md);
+  padding: var(--spacing-spacing-2xl);
+  background-color: var(--background-footer);
+  font-family: var(--font-family-font-family);
+}
+
+/* ============================================ */
+/* Link row                                       */
+/* ============================================ */
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-spacing-sm);
+}
+
+.linkWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-spacing-sm);
+}
+
+/* ============================================ */
+/* Link item (B5Body)                             */
+/* ============================================ */
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-family: var(--type-b5body-font-family);
+  font-size: var(--type-b5body-font-size);
+  font-weight: var(--type-b5body-font-weight);
+  line-height: var(--type-b5body-line-height);
+  letter-spacing: var(--type-b5body-letter-spacing);
+  color: var(--text-footer-link);
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.link:focus-visible {
+  outline: var(--spacing-spacing-3xs) solid var(--border-focus);
+  outline-offset: var(--spacing-spacing-3xs);
+}
+
+/* ============================================ */
+/* Vertical divider                               */
+/* ============================================ */
+.divider {
+  display: inline-block;
+  width: 1px;
+  height: 12px;
+  background-color: var(--background-divider);
+}
+
+/* ============================================ */
+/* Company info caption (C1Caption)               */
+/* ============================================ */
+.companyInfo {
+  font-family: var(--type-c1caption-font-family);
+  font-size: var(--type-c1caption-font-size);
+  font-weight: var(--type-c1caption-font-weight);
+  line-height: var(--type-c1caption-line-height);
+  letter-spacing: var(--type-c1caption-letter-spacing);
+  color: var(--text-footer-caption);
+}
+
+.companyInfo p {
+  margin: 0;
+}
+
+/* ============================================ */
+/* Copyright caption (C2Caption)                  */
+/* ============================================ */
+.copyright {
+  font-family: var(--type-c2caption-font-family);
+  font-size: var(--type-c2caption-font-size);
+  font-weight: var(--type-c2caption-font-weight);
+  line-height: var(--type-c2caption-line-height);
+  letter-spacing: var(--type-c2caption-letter-spacing);
+  color: var(--text-footer-caption);
+}

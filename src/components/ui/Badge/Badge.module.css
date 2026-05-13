@@ -1,0 +1,40 @@
+/* ============================================ */
+/* Badge — base                                   */
+/* ============================================ */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--spacing-spacing-xs);
+  border-radius: var(--spacing-spacing-lg);
+  color: var(--text-inverse);
+  text-align: center;
+  white-space: nowrap;
+
+  font-family: var(--type-c2caption-font-family);
+  font-size: var(--type-c2caption-font-size);
+  font-weight: var(--type-c2caption-font-weight);
+  line-height: var(--type-c2caption-line-height);
+  letter-spacing: var(--type-c2caption-letter-spacing);
+}
+
+/* ============================================ */
+/* Variant — pick                                 */
+/* ============================================ */
+.pick {
+  background-color: var(--background-pick);
+}
+
+/* ============================================ */
+/* Variant — recommend                            */
+/* ============================================ */
+.recommend {
+  background-color: var(--background-recommend);
+}
+
+/* ============================================ */
+/* Variant — update                               */
+/* ============================================ */
+.update {
+  background-color: var(--background-update);
+}

@@ -1,0 +1,142 @@
+/* ============================================ */
+/* GameCard — base                                */
+/* ============================================ */
+.card {
+  display: flex;
+  background-color: var(--background-white);
+  overflow: hidden;
+  transition: box-shadow 200ms ease;
+}
+
+/* Hover lift — Figma `state=hover` shadow/sm */
+.card:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+/* ============================================ */
+/* Orientation — vertical                         */
+/* ============================================ */
+.vertical {
+  flex-direction: column;
+  align-items: flex-start;
+  width: 300px;
+}
+
+/* ============================================ */
+/* Orientation — horizontal                       */
+/* ============================================ */
+.horizontal {
+  flex-direction: row;
+  align-items: stretch;
+  width: 600px;
+}
+
+/* ============================================ */
+/* Image zone — clips the zooming thumbnail      */
+/* ============================================ */
+.imageZone {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.vertical .imageZone {
+  width: 100%;
+}
+
+.imageZone .thumbnail {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 250ms ease;
+}
+
+/* On hover, image scales ~1.1x to mirror the Figma hover crop (330/300 ≈ 1.1) */
+.card:hover .imageZone .thumbnail {
+  transform: scale(1.1);
+}
+
+/* ============================================ */
+/* Info zone                                      */
+/* ============================================ */
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-spacing-lg);
+  padding: var(--spacing-spacing-lg);
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.horizontal .info {
+  width: 300px;
+  justify-content: center;
+  height: 100%;
+}
+
+/* ============================================ */
+/* Title block                                    */
+/* ============================================ */
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-spacing-xs);
+  width: 100%;
+}
+
+.titleText {
+  margin: 0;
+  width: 100%;
+  color: var(--text-primary);
+  font-family: var(--type-s2subtitle-font-family);
+  font-size: var(--type-s2subtitle-font-size);
+  font-weight: var(--type-s2subtitle-font-weight);
+  line-height: var(--type-s2subtitle-line-height);
+  letter-spacing: var(--type-s2subtitle-letter-spacing);
+}
+
+.categoryText {
+  margin: 0;
+  width: 100%;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  font-family: var(--type-b5body-font-family);
+  font-size: var(--type-b5body-font-size);
+  font-weight: var(--type-b5body-font-weight);
+  line-height: var(--type-b5body-line-height);
+  letter-spacing: var(--type-b5body-letter-spacing);
+}
+
+/* ============================================ */
+/* Deco — badge + device icons                    */
+/* ============================================ */
+.deco {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.badgeSpacer {
+  display: inline-block;
+}
+
+.devices {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-spacing-sm);
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.deviceIcon {
+  color: var(--icon-grey);
+  flex-shrink: 0;
+}

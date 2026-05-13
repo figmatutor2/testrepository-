@@ -1,0 +1,160 @@
+:root {
+  /* ============================================ */
+  /* Primitive — Spacing                          */
+  /* ============================================ */
+  --spacing-spacing-none: 0;
+  --spacing-spacing-3xs: 2px;
+  --spacing-spacing-xxs: 4px;
+  --spacing-spacing-xs: 8px;
+  --spacing-spacing-sm: 12px;
+  --spacing-spacing-md: 16px;
+  --spacing-spacing-lg: 20px;
+  --spacing-spacing-xl: 24px;
+  --spacing-spacing-2xl: 32px;
+  --spacing-spacing-3xl: 40px;
+
+  /* ============================================ */
+  /* Semantic — Layout (page-specific)            */
+  /* ============================================ */
+  --spacing-section-gap: 59px;
+  --spacing-grid-row-gap: 50px;
+  --spacing-login-padding-y: 60px;
+  --spacing-login-padding-x: 30px;
+  --spacing-login-gap: 14px;
+
+  /* ============================================ */
+  /* Primitive — Radius                           */
+  /* ============================================ */
+  --radius-radius-none: 0;
+  --radius-radius-xxs: 2px;
+  --radius-radius-xs: 4px;
+  --radius-radius-sm: 8px;
+  --radius-radius-md: 12px;
+  --radius-radius-lg: 16px;
+  --radius-radius-xl: 24px;
+
+  /* ============================================ */
+  /* Primitive — Font Family                      */
+  /* ============================================ */
+  --font-family-font-family: pretendard;
+
+  /* ============================================ */
+  /* Primitive — Font Size                        */
+  /* ============================================ */
+  --font-size-10: 10px;
+  --font-size-11: 11px;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-24: 24px;
+  --font-size-28: 28px;
+
+  /* ============================================ */
+  /* Primitive — Line Height                      */
+  /* ============================================ */
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-20: 20px;
+  --line-height-28: 28px;
+  --line-height-32: 32px;
+
+  /* ============================================ */
+  /* Primitive — Font Weight                      */
+  /* ============================================ */
+  --font-weight-400: 400;
+  --font-weight-700: 700;
+
+  /* ============================================ */
+  /* Semantic — Type (composite, expanded)        */
+  /* ============================================ */
+  /* H1Headline */
+  --type-h1headline-font-family: var(--font-family-font-family);
+  --type-h1headline-font-size: var(--font-size-28);
+  --type-h1headline-font-weight: var(--font-weight-700);
+  --type-h1headline-line-height: var(--line-height-32);
+  --type-h1headline-letter-spacing: 0;
+
+  /* H2Headline */
+  --type-h2headline-font-family: var(--font-family-font-family);
+  --type-h2headline-font-size: var(--font-size-24);
+  --type-h2headline-font-weight: var(--font-weight-700);
+  --type-h2headline-line-height: var(--line-height-28);
+  --type-h2headline-letter-spacing: 0;
+
+  /* S1Subtitle */
+  --type-s1subtitle-font-family: var(--font-family-font-family);
+  --type-s1subtitle-font-size: var(--font-size-18);
+  --type-s1subtitle-font-weight: var(--font-weight-700);
+  --type-s1subtitle-line-height: var(--line-height-20);
+  --type-s1subtitle-letter-spacing: 0;
+
+  /* S2Subtitle */
+  --type-s2subtitle-font-family: var(--font-family-font-family);
+  --type-s2subtitle-font-size: var(--font-size-16);
+  --type-s2subtitle-font-weight: var(--font-weight-700);
+  --type-s2subtitle-line-height: var(--line-height-20);
+  --type-s2subtitle-letter-spacing: 0;
+
+  /* B1Body */
+  --type-b1body-font-family: var(--font-family-font-family);
+  --type-b1body-font-size: var(--font-size-15);
+  --type-b1body-font-weight: var(--font-weight-700);
+  --type-b1body-line-height: var(--line-height-18);
+  --type-b1body-letter-spacing: 0;
+
+  /* B2Body */
+  --type-b2body-font-family: var(--font-family-font-family);
+  --type-b2body-font-size: var(--font-size-14);
+  --type-b2body-font-weight: var(--font-weight-400);
+  --type-b2body-line-height: var(--line-height-16);
+  --type-b2body-letter-spacing: 0;
+
+  /* B3Body */
+  --type-b3body-font-family: var(--font-family-font-family);
+  --type-b3body-font-size: var(--font-size-14);
+  --type-b3body-font-weight: var(--font-weight-700);
+  --type-b3body-line-height: var(--line-height-16);
+  --type-b3body-letter-spacing: 0;
+
+  /* B4Body */
+  --type-b4body-font-family: var(--font-family-font-family);
+  --type-b4body-font-size: var(--font-size-13);
+  --type-b4body-font-weight: var(--font-weight-700);
+  --type-b4body-line-height: var(--line-height-16);
+  --type-b4body-letter-spacing: 0;
+
+  /* B5Body */
+  --type-b5body-font-family: var(--font-family-font-family);
+  --type-b5body-font-size: var(--font-size-12);
+  --type-b5body-font-weight: var(--font-weight-400);
+  --type-b5body-line-height: var(--line-height-14);
+  --type-b5body-letter-spacing: 0;
+
+  /* C1Caption */
+  --type-c1caption-font-family: var(--font-family-font-family);
+  --type-c1caption-font-size: var(--font-size-11);
+  --type-c1caption-font-weight: var(--font-weight-400);
+  --type-c1caption-line-height: var(--line-height-16);
+  --type-c1caption-letter-spacing: -0.3px;
+
+  /* C2Caption */
+  --type-c2caption-font-family: var(--font-family-font-family);
+  --type-c2caption-font-size: var(--font-size-10);
+  --type-c2caption-font-weight: var(--font-weight-400);
+  --type-c2caption-line-height: var(--line-height-16);
+  --type-c2caption-letter-spacing: -0.3px;
+
+  /* ============================================ */
+  /* Semantic — Shadow                            */
+  /* ============================================ */
+  /* shadow/sm: offset (0, spacing-none), radius spacing-sm, color black/Black 10% */
+  --shadow-sm: 0 var(--spacing-spacing-none) var(--spacing-spacing-sm) 0
+    var(--black-black-10);
+  /* shadow/lg: offset (0, spacing-xs), radius spacing-xl, color black/Black 10% */
+  --shadow-lg: 0 var(--spacing-spacing-xs) var(--spacing-spacing-xl) 0
+    var(--black-black-10);
+}

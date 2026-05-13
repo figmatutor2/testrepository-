@@ -1,0 +1,10 @@
+/* ============================================ */
+/* Thumbnail — base                               */
+/* ============================================ */
+.thumbnail {
+  display: block;
+  width: 153px;
+  height: 192px;
+  object-fit: cover;
+  border-radius: var(--radius-radius-sm);
+}
